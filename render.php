@@ -138,7 +138,16 @@ function ki_render($lang,$slug,$ids=[]){
 <dialog id="searchbox" aria-label="<?=$search?>">
 <div class="dialogtop flex"><input autofocus type="search" aria-label="<?=$search?>" placeholder="<?=$t('Produkte und Seiten suchen','Search products and pages','Поиск по сайту')?>"><button aria-label="<?=$t('Schließen','Close','Закрыть')?>">×</button></div>
 <div class="results links"><?php
-$list(array_diff(array_keys($pages),['home']));
+foreach($pages as $key=>$entry){
+    if($key==='home')continue;
+    $terms=$entry['body']??'';
+    if($ids){
+        $id=$ids[$lang][$key];
+        $terms=get_post_status($id)==='publish'&&!post_password_required($id)
+            ?wp_strip_all_tags(strip_shortcodes(get_post_field('post_content',$id))):'';
+    }
+    echo '<a href="'.$url($key).'" data-terms="'.$h($terms).'">'.$name($key).'<b>→</b></a>';
+}
 foreach($groups as $key=>$v)foreach($pages[$key]['links'] as $pair)if($pair[0][0]!=='@') echo $link($pair);
 ?><p hidden role="status"><?=$t('Keine Treffer. Versuchen Sie einen kürzeren Suchbegriff.','No results. Try a shorter search term.','Ничего не найдено. Сократите запрос.')?></p></div>
 </dialog>

@@ -22,11 +22,23 @@ document.addEventListener('keydown',e=>{
 for(const event of ['click','focusin']) document.addEventListener(event,e=>{if(!e.target.closest('.mast'))closeNav()});
 matchMedia('(max-width: 930px)').addEventListener('change',closeNav);
 const options=[...document.querySelectorAll('.results a')];
-const clean=s=>s.toLocaleLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').normalize('NFD').replace(/[^\p{L}\d]/gu,'');
+const clean=s=>s.toLowerCase().normalize('NFD').replace(/[^\p{L}\d]/gu,'');
+const index=options.map(a=>[a,clean(a.textContent),clean(a.dataset.terms||'')]);
 const filter=()=>{
-  const query=clean(field.value);
-  for(const a of options)a.hidden=!clean(a.textContent).includes(query);
-  get('.results p').hidden=options.some(a=>!a.hidden);
+  const value=clean(field.value);
+  const query=document.documentElement.lang==='de'
+    ?value.replace(/^hueft/,'huft').replace(/^hufte$/,'huft').replace(/^primaer/,'primar')
+    :value;
+  const matches=[[],[],[]];
+  for(const [a,title,terms] of index){
+    const rank=title.startsWith(query)?0:title.includes(query)?1:
+      query.length>=3&&terms.includes(query)?2:-1;
+    a.hidden=rank<0;
+    if(rank>=0)matches[rank].push(a);
+  }
+  const empty=get('.results p'),visible=matches.flat();
+  empty.hidden=visible.length>0;
+  empty.before(...visible);
   get('.results').scrollTop=0;
 };
 field.oninput=filter;

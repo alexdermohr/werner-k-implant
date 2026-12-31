@@ -18,7 +18,7 @@ const base = process.argv[2] || 'https://alexdermohr.github.io/werner-k-implant/
      assert.ok(result<2,p.url()+' overflow '+result+'px at '+width);
     };
     await go('');
-    assert.equal(await p.locator('.editor').count(),base.includes('github.io')?0:1);
+    assert.equal(await p.locator('.editor').count(),new URL(base).hostname.endsWith('.ts.net')?1:0);
     await p.click('#expand');await p.click('#dropdown a[href$="knie/"]');await route('knie/');
     await p.click('.entries a[href$="4fit-tin/"]');await route('4fit-tin/');
     await p.click('.langs [lang=en]');await route('en/4fit-tin/');
@@ -26,6 +26,10 @@ const base = process.argv[2] || 'https://alexdermohr.github.io/werner-k-implant/
     await size(375);await p.click('.menu');await p.click('#expand');await p.click('#dropdown a[href$="huefte/"]');await route('ru/huefte/');
     await p.click('.langs [lang=de]');await route('huefte/');
     await p.click('#find');await p.fill('dialog input','xyzabc123');assert.ok(await p.isVisible('.results p'));
+    for(const [term,route] of [['Hüfte','huefte'],['Huefte','huefte'],['TiN','4fit-tin'],['Titannitrid','4fit-tin']]){
+      await p.fill('dialog input',term);
+      assert.ok(await p.isVisible('.results a[href$="'+route+'/"]'),term);
+    }
     await p.fill('dialog input','4 fit');await p.click('.results a[href$="4fit/"]');await route('4fit/');
     await p.click('header .brand');await route('');
     await p.click('.hero a');await route('produkte/');
