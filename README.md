@@ -16,3 +16,9 @@ Unverbindlicher Gestaltungsentwurf. Die Vorschau ist keine offizielle Hersteller
 * WordPress verwendet dieselbe Darstellung separat in einer geschützten Installation. Der einmalige CLI-Import erfordert eine leere lokale Testinstanz mit eigenem Zugriffsschutz. Die Redaktion bearbeitet Seitentitel, Inhalte und Beitragsbilder. Menüstruktur, Produktzuordnung und Verweise sind im Datensatz gepflegt. Unter Seiten → Sprachübersicht öffnet die Redaktion die vorhandenen Fassungen im Editor und kann unvollständige Sprachgruppen filtern. Die Suche gewichtet Titel vor Seitentexten und berücksichtigt deutsche Suchvarianten wie Hüfte und Huefte. Änderungen im Editor bleiben privat. Es gibt keinen automatischen Export von WordPress zu Pages.
 
 Vor einem produktiven Einsatz sind unter anderem Originalbilder, Gestaltungsfreigabe, medizinische und sprachliche Prüfung, länderspezifische Produktfreigaben und eigene rechtliche Angaben erforderlich.
+
+## Redaktion zum Ausprobieren
+
+Über „WordPress“ öffnet sich die Testkopie auf playground.wordpress.net in einem neuen Tab. Texte, Titel und Beitragsbilder werden in dieser Kopie gespeichert. Mit der Sprachübersicht lassen sich die dazugehörigen Seiten finden. Keine Daten aus Kundeninstallationen verwenden. Für einen frischen Stand den Tab schließen und die Demo erneut starten.
+
+Nach dem statischen Build erstellt `python3 playground/build.py` aus Theme, Katalog und öffentlichen Bildern das Paket `docs/redaktion.zip`. Es enthält eine neue Redaktion und keine Datenbankkopie. `node test-playground.cjs` prüft den öffentlichen Einstieg, die Sprachübersicht und die Speicherung von Texten und Bildern im temporären Browser.

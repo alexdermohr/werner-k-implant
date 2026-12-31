@@ -63,6 +63,7 @@ function ki_render($lang,$slug,$ids=[]){
 <header>
 <div class="utility"><div class="wrap flex">
 <span class="flag"><?=$study?></span>
+<?php if(!$ids): ?><a class="wp-start" target="_blank" rel="noopener noreferrer" href="https://playground.wordpress.net/?mode=seamless&amp;storage=temp&amp;blueprint-url=https://alexdermohr.github.io/werner-k-implant/redaktion.zip" title="<?=$t('Neue WordPress-Testkopie öffnen','Open a fresh WordPress copy','Открыть тестовую копию WordPress')?>">WordPress <span><?=$t('ausprobieren','demo','демо')?></span> ↗</a><?php endif ?>
 <a class="loc" href="<?=$region?>"><?=$country?> ↗</a>
 <a href="<?=$url('kontakt')?>"><?=$name('kontakt')?></a>
 <button id="find" aria-label="<?=$search?>"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><span><?=$search?></span></button>
