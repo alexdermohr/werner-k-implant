@@ -1,0 +1,1812 @@
+{
+ "de": {
+  "pages": {
+   "home": {
+    "title": "Implantate für die Orthopädie",
+    "body": "K-implant entwickelt und vertreibt Gelenkimplantate. Unser Sortiment reicht von Hüft- und Kniesystemen bis zu individuellen Sonderanfertigungen.",
+    "links": [],
+    "art": "team"
+   },
+   "produkte": {
+    "title": "Produkte",
+    "body": "Wählen Sie einen Bereich oder suchen Sie direkt nach einem Produkt.",
+    "links": [],
+    "art": ""
+   },
+   "patienten": {
+    "title": "Patienteninformationen",
+    "body": "Sie haben Fragen zu Ihrem Implantat? K-implant bietet nach Vereinbarung ein persönliches Gespräch an. Einen gedruckten Patientenratgeber erhalten Sie beim Unternehmen oder über Ihre Arztpraxis.",
+    "links": [
+     [
+      "patienteninformationen/",
+      "Patienteninformationen"
+     ],
+     [
+      "patienteninformationen/qualitycheck/",
+      "Qualitycheck"
+     ],
+     [
+      "kontakt/",
+      "Kontakt"
+     ]
+    ],
+    "art": "team"
+   },
+   "unternehmen": {
+    "title": "Unternehmen",
+    "body": "Die K-implant GmbH ist ein Medizintechnikunternehmen mit Sitz in Garbsen bei Hannover. Im Mittelpunkt stehen der Gelenkersatz und die Entwicklung von Sonderanfertigungen.",
+    "links": [
+     [
+      "unternehmen/",
+      "Unternehmen"
+     ],
+     [
+      "unternehmen/entwicklung/",
+      "Entwicklung"
+     ],
+     [
+      "unternehmen/firmenhistorie/",
+      "Firmenhistorie"
+     ],
+     [
+      "unternehmen/qualitaet/",
+      "Qualität"
+     ],
+     [
+      "unternehmen/qualitaet/dienstleistung-2/",
+      "Dienstleistung"
+     ]
+    ],
+    "art": "gold"
+   },
+   "kontakt": {
+    "title": "Kontakt",
+    "body": "K-implant GmbH · Andreaestraße 52 · 30826 Garbsen",
+    "links": [
+     [
+      "kontakt/",
+      "Kontakt"
+     ],
+     [
+      "kontakt/anfahrt/",
+      "Anfahrt"
+     ],
+     [
+      "kontakt/downloadbereich/",
+      "Downloads"
+     ]
+    ],
+    "art": ""
+   },
+   "aktuelles": {
+    "title": "Aktuelles",
+    "body": "Aus dem Veranstaltungsarchiv 2026",
+    "links": [
+     [
+      "5491-2/5491/",
+      "13.–14.11.2026 · Minden · Hands-on Trauma & Ortho Simulation"
+     ],
+     [
+      "ekb-19-endoprothetikkongress-berlin-12-bis-14-februar-2026/5488/",
+      "12.–14.02.2026 · Berlin · EKB 19"
+     ],
+     [
+      "category/aktuelles/",
+      "Aktuelles"
+     ],
+     [
+      "category/veranstaltungen/",
+      "Veranstaltungen"
+     ],
+     [
+      "category/presse/",
+      "Pressemitteilungen"
+     ]
+    ],
+    "art": ""
+   },
+   "huefte": {
+    "title": "Hüftversorgung",
+    "body": "",
+    "links": [
+     [
+      "produkte/huefte/hueftschaefte/",
+      "Hüftschäfte"
+     ],
+     [
+      "kurzschaefte/",
+      "Kurzschäfte"
+     ],
+     [
+      "@mi-ms",
+      "Mi-MS Kurzschaft"
+     ],
+     [
+      "bx/",
+      "BX Kurzschaft"
+     ],
+     [
+      "schaefte/",
+      "Standardschäfte"
+     ],
+     [
+      "exp/",
+      "EXP Hüftschaft"
+     ],
+     [
+      "geradschaft/",
+      "Geradschaft Typ Müller"
+     ],
+     [
+      "spo/",
+      "SPC Schaft"
+     ],
+     [
+      "zs/",
+      "Z Hüftschaft"
+     ],
+     [
+      "eu/",
+      "EU-Fit Hüftschaft"
+     ],
+     [
+      "amd/",
+      "AMD Hüftschaft"
+     ],
+     [
+      "coxa-fit/",
+      "Coxa-Fit Hüftschaft"
+     ],
+     [
+      "rb/",
+      "RB Hüftschaft"
+     ],
+     [
+      "pro-ms/",
+      "Pro-MS Hüftschaft"
+     ],
+     [
+      "produkte/huefte/hueftkoepfe/",
+      "Hüftköpfe"
+     ],
+     [
+      "femoral-koepfe/",
+      "Metall-/Keramikköpfe"
+     ],
+     [
+      "frakturkopf/",
+      "Fraktur-/Großkopf"
+     ],
+     [
+      "bipolarkopf/",
+      "Bipolarkopf/Duokopf"
+     ],
+     [
+      "produkte/huefte/hueftpfannen/",
+      "Hüftpfannen"
+     ],
+     [
+      "macro-hueftpfanne/",
+      "Macro Hüftpfanne"
+     ],
+     [
+      "cemented-pfanne/",
+      "Zementierte Hüftpfanne"
+     ],
+     [
+      "pr-pfanne/",
+      "PR PressFit Hüftpfanne"
+     ],
+     [
+      "opti-pfanne/",
+      "Opti PressFit Hüftpfanne"
+     ]
+    ],
+    "art": ""
+   },
+   "knie": {
+    "title": "Knieversorgung",
+    "body": "",
+    "links": [
+     [
+      "@4fit",
+      "4 Fit Total Knee System"
+     ],
+     [
+      "@4fit-tin",
+      "4Fit Primär-Allergieknie"
+     ],
+     [
+      "@modular",
+      "Modular-Knie"
+     ],
+     [
+      "3d-knie/",
+      "3D Knienavigation"
+     ],
+     [
+      "zn-knie/",
+      "ZN Kniesystem"
+     ]
+    ],
+    "art": "gold"
+   },
+   "schulter": {
+    "title": "Schulterversorgung",
+    "body": "",
+    "links": [
+     [
+      "schultersystem-i-2/",
+      "Schultersystem I"
+     ],
+     [
+      "schultersystem-ii/",
+      "Schultersystem II"
+     ]
+    ],
+    "art": ""
+   },
+   "gelenke": {
+    "title": "Kleine Gelenke",
+    "body": "",
+    "links": [
+     [
+      "hand/",
+      "Hand"
+     ],
+     [
+      "upper-extremity/",
+      "Upper Extremity"
+     ],
+     [
+      "tendon/",
+      "Tendon"
+     ],
+     [
+      "fingerverbindungen/",
+      "Fingerverbindungen"
+     ],
+     [
+      "fus/",
+      "Fuß"
+     ],
+     [
+      "c-nail/",
+      "C-Nail"
+     ],
+     [
+      "c-nail-distractor/",
+      "C-Nail Distractor"
+     ],
+     [
+      "produkte/sonderprodukte/toegrip-hammerzehenimplantat/",
+      "Toegrip®"
+     ]
+    ],
+    "art": ""
+   },
+   "revision": {
+    "title": "Revisionsversorgung",
+    "body": "",
+    "links": [
+     [
+      "huftrevision/",
+      "Hüftrevision"
+     ],
+     [
+      "revisions-schaefte/",
+      "Revisionsschäfte"
+     ],
+     [
+      "emr-schaft/",
+      "EMR Modularer Revisionsschaft"
+     ],
+     [
+      "mc-revi-schaft/",
+      "MC Hüftrevisionsschaft"
+     ],
+     [
+      "revisions-pfannen/",
+      "Revisionspfannen"
+     ],
+     [
+      "dual-mobilitytripolar/",
+      "Dual Mobility / Tripolare Hüftrevisionspfanne"
+     ],
+     [
+      "oval-cup/",
+      "Ovale Revisionspfanne"
+     ],
+     [
+      "knierevision/",
+      "Knierevision"
+     ],
+     [
+      "4fit-revi-knie/",
+      "4Fit Revisionsknie"
+     ],
+     [
+      "4fit-revi-hinge-knie/",
+      "4Fit Revisionsknie Gekoppelt"
+     ],
+     [
+      "zubehoer/",
+      "Zubehör"
+     ],
+     [
+      "revision-tools/",
+      "Revisions-Tools"
+     ],
+     [
+      "revision-meshes/",
+      "Revisionsnetze"
+     ],
+     [
+      "revision-hip-spacer/",
+      "Hüft-Spacer"
+     ],
+     [
+      "produkte/knie/revisionsversorgung/",
+      "Revisionsversorgung"
+     ]
+    ],
+    "art": ""
+   },
+   "tars": {
+    "title": "Tumor TARS",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "osteosynthese": {
+    "title": "Osteosynthese",
+    "body": "",
+    "links": [
+     [
+      "produkte/osteosynthese/humanversorgung/winkelstabile-systeme/",
+      "Winkelstabile Systeme"
+     ],
+     [
+      "produkte/osteosynthese/humanversorgung/fuss-systeme/",
+      "Fuss-Systeme"
+     ],
+     [
+      "produkte/osteosynthese/humanversorgung/durchbohrte-schrauben/",
+      "Durchbohrte Schrauben"
+     ],
+     [
+      "produkte/osteosynthese/humanversorgung/naegel/",
+      "Nägel"
+     ],
+     [
+      "produkte/osteosynthese/humanversorgung/draehte/",
+      "Drähte"
+     ],
+     [
+      "produkte/osteosynthese/humanversorgung/prox-femurnagelsystem/",
+      "Proximales Femurnagelsystem"
+     ],
+     [
+      "peripro-tauma/",
+      "Peripro"
+     ],
+     [
+      "rib-plate-trauma/",
+      "Rib Plate"
+     ],
+     [
+      "produkte/osteosynthese/veterinaerversorgung/",
+      "Veterinärversorgung"
+     ]
+    ],
+    "art": ""
+   },
+   "spezial": {
+    "title": "Sonderprodukte",
+    "body": "",
+    "links": [
+     [
+      "navirobo/",
+      "Navigation & Roboter"
+     ],
+     [
+      "zementstopper/",
+      "Zementstopper"
+     ],
+     [
+      "bone-sub/",
+      "Knochenersatzmaterial"
+     ],
+     [
+      "produkte/sonderprodukte/vessel-x/",
+      "Vessel-X®"
+     ],
+     [
+      "produkte/sonderprodukte/vessel-x/osteo-g/",
+      "Osteo-G"
+     ],
+     [
+      "produkte/sonderprodukte/einwegmaschinen/",
+      "Einwegmaschinen"
+     ],
+     [
+      "produkte/sonderprodukte/accudrill/",
+      "Accudrill – Powertool"
+     ],
+     [
+      "produkte/sonderprodukte/endodriver/",
+      "EndoDriver®"
+     ],
+     [
+      "produkte/sonderprodukte/revisions-service/",
+      "Revisionsservice"
+     ],
+     [
+      "produkte/sonderprodukte/knochenzement/",
+      "Knochenzement"
+     ],
+     [
+      "produkte/sonderprodukte/synimix-v/",
+      "Synimix V"
+     ],
+     [
+      "produkte/sonderprodukte/fev/",
+      "FEV"
+     ],
+     [
+      "produkte/sonderprodukte/wundspreizer/",
+      "Wundspreizer"
+     ],
+     [
+      "produkte/sonderprodukte/sonderanfertigungen/",
+      "Sonderanfertigungen"
+     ]
+    ],
+    "art": ""
+   },
+   "werkstoffe": {
+    "title": "Werkstoffe",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "custom": {
+    "title": "Custom Line",
+    "body": "",
+    "links": [
+     [
+      "custom-schulter/",
+      "Custom Schulter"
+     ],
+     [
+      "bone-segment/",
+      "Bone Segment"
+     ],
+     [
+      "special-heads/",
+      "Special Heads"
+     ],
+     [
+      "uni-inlay/",
+      "Uni Inlay"
+     ],
+     [
+      "antibakterielle-beschichtung/",
+      "Antibakterielle Beschichtung"
+     ],
+     [
+      "antibakterielle-spacer/",
+      "Antibakterielle Spacer"
+     ],
+     [
+      "double-plate/",
+      "Double Plate"
+     ],
+     [
+      "tibia-connector/",
+      "Tibia Connector"
+     ],
+     [
+      "interpro-fracture-fixation/",
+      "Interpro Fracture Fixation"
+     ],
+     [
+      "connector/",
+      "Connector"
+     ],
+     [
+      "total-femur-con/",
+      "Total Femur Con"
+     ],
+     [
+      "3d-models/",
+      "3D Models"
+     ],
+     [
+      "tars/",
+      "TARS"
+     ]
+    ],
+    "art": ""
+   },
+   "trauma": {
+    "title": "Trauma",
+    "body": "",
+    "links": [
+     [
+      "trauma-intercus/",
+      "Trauma Intercus"
+     ],
+     [
+      "trauma-platten-medin/",
+      "Trauma Platten Medin"
+     ]
+    ],
+    "art": ""
+   },
+   "archiv": {
+    "title": "Historienarchiv",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "4fit": {
+    "title": "4 Fit Total Knee System",
+    "body": "Zum 4Fit Total Knee System gehört das 4Fit Primär-Allergieknie.",
+    "links": [
+     [
+      "@4fit-tin",
+      "4Fit Primär-Allergieknie"
+     ],
+     [
+      "produkte/knie/4-fit-kniesystem/",
+      "4 Fit Total Knee System"
+     ]
+    ],
+    "art": "gold"
+   },
+   "4fit-tin": {
+    "title": "4Fit Primär-Allergieknie",
+    "body": "Die Oberfläche des 4Fit Primär-Allergieknies ist mit Titannitrid (TiN) beschichtet. K-implant führt die Varianten Standard, PS, Fix und Mobile.",
+    "links": [
+     [
+      "produkte/knie/4-fit-kniesystem/4fit-primaer-allergieknie/",
+      "4Fit Primär-Allergieknie"
+     ]
+    ],
+    "art": "gold"
+   },
+   "modular": {
+    "title": "Modular-Knie",
+    "body": "Modular-Knee gehört zu den Kniesystemen von K-implant. Für technische Unterlagen wenden Sie sich bitte an den Hersteller.",
+    "links": [
+     [
+      "modular-knie/",
+      "Modular-Knie"
+     ]
+    ],
+    "art": "gold"
+   },
+   "mi-ms": {
+    "title": "Mi-MS Kurzschaft",
+    "body": "Der Mi-MS ist im Hüftprogramm unter den Kurzschäften zu finden.",
+    "links": [
+     [
+      "mi-ms/",
+      "Mi-MS Kurzschaft"
+     ]
+    ],
+    "art": "gold"
+   }
+  },
+  "groups": {
+   "huefte": "produkte/huefte/",
+   "knie": "produkte/knie/",
+   "schulter": "produkte/sonderprodukte/schultersystem-i/",
+   "gelenke": "produkte/extremitaeten/",
+   "revision": "produkte/revisionsversorgung-2/",
+   "tars": "tumor-tars/",
+   "osteosynthese": "produkte/osteosynthese/",
+   "spezial": "produkte/sonderprodukte/",
+   "werkstoffe": "produkte/werkstoffe/",
+   "custom": "custom-line/",
+   "trauma": "trauma/",
+   "archiv": "produkte/knie/primaerversorgung/historienarchive-2/"
+  },
+  "detail": {
+   "4fit": "knie",
+   "4fit-tin": "knie",
+   "modular": "knie",
+   "mi-ms": "huefte"
+  },
+  "legal": [
+   "impressum/",
+   "datenschutz/"
+  ]
+ },
+ "en": {
+  "pages": {
+   "home": {
+    "title": "Orthopaedic implants",
+    "body": "K-implant develops and distributes joint implants. The range extends from hip and knee systems to custom designs.",
+    "links": [],
+    "art": "team"
+   },
+   "produkte": {
+    "title": "Products",
+    "body": "Select a category or search by product name.",
+    "links": [],
+    "art": ""
+   },
+   "patienten": {
+    "title": "Patient information",
+    "body": "Questions about your implant? K-implant offers personal consultations by appointment. A printed patient guide is available from the company or your doctor.",
+    "links": [
+     [
+      "en/patient-informations/",
+      "Patient Information"
+     ],
+     [
+      "en/patient-informations/qualitycheck/",
+      "Qualitycheck"
+     ],
+     [
+      "en/contact/",
+      "Contact"
+     ]
+    ],
+    "art": "team"
+   },
+   "unternehmen": {
+    "title": "Company",
+    "body": "K-implant GmbH is a medical technology company based in Garbsen near Hanover, Germany. Its work focuses on joint replacement and custom designs.",
+    "links": [
+     [
+      "en/company/",
+      "Company"
+     ],
+     [
+      "en/company/development/",
+      "Development"
+     ],
+     [
+      "en/company/history/",
+      "History"
+     ],
+     [
+      "en/company/quality/",
+      "Quality"
+     ],
+     [
+      "en/company/quality/service/",
+      "Service"
+     ]
+    ],
+    "art": "gold"
+   },
+   "kontakt": {
+    "title": "Contact",
+    "body": "K-implant GmbH · Andreaestraße 52 · 30826 Garbsen",
+    "links": [
+     [
+      "en/contact/",
+      "Contact"
+     ],
+     [
+      "en/contact/directions/",
+      "Directions"
+     ],
+     [
+      "en/contact/download-area/",
+      "Downloads"
+     ]
+    ],
+    "art": ""
+   },
+   "aktuelles": {
+    "title": "News",
+    "body": "From the 2026 event archive",
+    "links": [
+     [
+      "en/5491-2/5491/",
+      "13.–14.11.2026 · Minden · Hands-on Trauma & Ortho Simulation"
+     ],
+     [
+      "en/ekb-19th-endoprosthetics-congress-berlin-february-12th-to-14th-2026/5488/",
+      "12.–14.02.2026 · Berlin · EKB 19"
+     ],
+     [
+      "en/category/news/",
+      "News"
+     ],
+     [
+      "en/category/eventplaner/",
+      "Event Planer"
+     ],
+     [
+      "en/category/press/",
+      "Press releases"
+     ]
+    ],
+    "art": ""
+   },
+   "huefte": {
+    "title": "Hip systems",
+    "body": "",
+    "links": [
+     [
+      "en/products/hip/hip-stems/",
+      "Hip stems"
+     ],
+     [
+      "en/kurzschaefte/",
+      "Short Stems"
+     ],
+     [
+      "@mi-ms",
+      "Mi-Ms Short Stem"
+     ],
+     [
+      "en/bx/",
+      "BX Short Stem"
+     ],
+     [
+      "en/stems/",
+      "Standard Stems"
+     ],
+     [
+      "en/exp/",
+      "EXP Hip Stem"
+     ],
+     [
+      "en/mueller/",
+      "Straight Stem"
+     ],
+     [
+      "en/spo/",
+      "SPC-Stem"
+     ],
+     [
+      "en/zs/",
+      "ZS-Stem"
+     ],
+     [
+      "en/eu/",
+      "EU-Stem"
+     ],
+     [
+      "en/amd/",
+      "AMD-Stem"
+     ],
+     [
+      "en/coxa-fit/",
+      "Coxa-Fit-Stem"
+     ],
+     [
+      "en/rb/",
+      "RB Hip Stem"
+     ],
+     [
+      "en/pro-ms/",
+      "Pro-MS Hip Stem"
+     ],
+     [
+      "en/products/hip/femoral-heads/",
+      "Femoral heads"
+     ],
+     [
+      "en/femoral-heads-2/",
+      "Steel-/Ceramic-Heads"
+     ],
+     [
+      "en/fracture-head/",
+      "Fracture Head"
+     ],
+     [
+      "en/bipolar-head/",
+      "Bipolar Head"
+     ],
+     [
+      "en/products/hip/hip-cup/",
+      "Acetabulum cup"
+     ],
+     [
+      "en/macro-hueftschaft/",
+      "Macro Hüftpfanne"
+     ],
+     [
+      "en/cemented/",
+      "Cemented Cups"
+     ],
+     [
+      "en/pr/",
+      "PR PressFit Cup"
+     ],
+     [
+      "en/opti/",
+      "Opti PressFit Cup"
+     ]
+    ],
+    "art": ""
+   },
+   "knie": {
+    "title": "Knee systems",
+    "body": "",
+    "links": [
+     [
+      "@4fit",
+      "4 fit – knee system"
+     ],
+     [
+      "@4fit-tin",
+      "4Fit Primary Allergy Knee"
+     ],
+     [
+      "@modular",
+      "Modular-Knee"
+     ],
+     [
+      "en/3d-knie/",
+      "3D Knee Navigation"
+     ],
+     [
+      "en/zn-knie/",
+      "ZN Knee System"
+     ]
+    ],
+    "art": "gold"
+   },
+   "schulter": {
+    "title": "Shoulder systems",
+    "body": "",
+    "links": [
+     [
+      "en/schultersystem-i/",
+      "Shoulder System I"
+     ],
+     [
+      "en/schultersystem-ii/",
+      "Shoulder System II"
+     ]
+    ],
+    "art": ""
+   },
+   "gelenke": {
+    "title": "Small joints",
+    "body": "",
+    "links": [
+     [
+      "en/hand/",
+      "Hand"
+     ],
+     [
+      "en/upper-extremity/",
+      "Upper Extremity"
+     ],
+     [
+      "en/tendon/",
+      "Tendon"
+     ],
+     [
+      "en/finger-joints/",
+      "Finger Joints"
+     ],
+     [
+      "en/foot/",
+      "foot"
+     ],
+     [
+      "en/c-nail/",
+      "C-Nail"
+     ],
+     [
+      "en/c-nail-distractor/",
+      "C-Nail Distractor"
+     ],
+     [
+      "en/products/special-products/deutsch-toegrip-hammerzehenimplantat/",
+      "Toegrip®"
+     ]
+    ],
+    "art": ""
+   },
+   "revision": {
+    "title": "Revision systems",
+    "body": "",
+    "links": [
+     [
+      "en/hip-revision/",
+      "hip revision"
+     ],
+     [
+      "en/revisions-schaefte/",
+      "Revision stems"
+     ],
+     [
+      "en/emr-schaft/",
+      "EMR Modularer Revisionsschaft"
+     ],
+     [
+      "en/mc-revi-schaft/",
+      "MC Hüftrevisionsschaft"
+     ],
+     [
+      "en/revisions-pfannen/",
+      "Revision cups"
+     ],
+     [
+      "en/dual-mobilitytripolar/",
+      "Dual Mobility/Tripolar"
+     ],
+     [
+      "en/oval-cup/",
+      "Ovale Revisionspfanne"
+     ],
+     [
+      "en/knee-revision/",
+      "knee revision"
+     ],
+     [
+      "en/4fit-revi-knie/",
+      "4Fit Revision Knee"
+     ],
+     [
+      "en/4fit-revi-hinge-knie/",
+      "4Fit Revisionsknie Hinged"
+     ],
+     [
+      "en/accesories/",
+      "accesories"
+     ],
+     [
+      "en/revision-tools/",
+      "Revisions-Tools"
+     ],
+     [
+      "en/revision-meshes/",
+      "Revisionsnetze"
+     ],
+     [
+      "en/revision-hip-spacer/",
+      "Hüft-Spacer"
+     ],
+     [
+      "en/products/knee/revision-supplies/",
+      "Revision supplies"
+     ]
+    ],
+    "art": ""
+   },
+   "tars": {
+    "title": "Tumour TARS",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "osteosynthese": {
+    "title": "Osteosynthesis",
+    "body": "",
+    "links": [
+     [
+      "en/products/osteosynthesis/human-care/angle-stable-systems/",
+      "Angle stable Systems"
+     ],
+     [
+      "en/products/osteosynthesis/human-care/foot-systems/",
+      "Foot-Systems"
+     ],
+     [
+      "en/products/osteosynthesis/human-care/cannulated-screws/",
+      "Cannulated Screws"
+     ],
+     [
+      "en/products/osteosynthesis/human-care/nails/",
+      "Nails"
+     ],
+     [
+      "en/products/osteosynthesis/human-care/wires/",
+      "Wires"
+     ],
+     [
+      "en/products/osteosynthesis/human-care/prox-femur-nail-system/",
+      "Proximal Femur nail system"
+     ],
+     [
+      "en/peripro-tauma/",
+      "Peripro"
+     ],
+     [
+      "en/rib-plate-trauma/",
+      "Rib Plate"
+     ],
+     [
+      "en/products/osteosynthesis/veterinary-care/",
+      "Veterinary care"
+     ]
+    ],
+    "art": ""
+   },
+   "spezial": {
+    "title": "Special products",
+    "body": "",
+    "links": [
+     [
+      "en/navirobo/",
+      "Navigation & Roboter"
+     ],
+     [
+      "en/bone-cement-restrictor/",
+      "Bone Cement Restrictor"
+     ],
+     [
+      "en/bone-sub/",
+      "Knochenersatzmaterial"
+     ],
+     [
+      "en/products/special-products/en-vessel-x/",
+      "Vessel-X®"
+     ],
+     [
+      "en/products/special-products/en-vessel-x/en-osteo-g/",
+      "Osteo-G"
+     ],
+     [
+      "en/products/special-products/single-use-machines/",
+      "Single use machines"
+     ],
+     [
+      "en/products/special-products/en-accudrill/",
+      "Accudrill Powertool"
+     ],
+     [
+      "en/products/special-products/en-endodriver/",
+      "Endodriver®"
+     ],
+     [
+      "en/products/special-products/revision-service/",
+      "Revision service"
+     ],
+     [
+      "en/products/special-products/bone-cement/",
+      "Bone cement"
+     ],
+     [
+      "en/products/special-products/en-synimix-v/",
+      "Synimix V"
+     ],
+     [
+      "en/products/special-products/en-fev/",
+      "FDS"
+     ],
+     [
+      "en/products/special-products/en-wundspreizer/",
+      "Surgical spreader"
+     ],
+     [
+      "en/products/special-products/en-sonderanfertigung/",
+      "Custom build"
+     ]
+    ],
+    "art": ""
+   },
+   "werkstoffe": {
+    "title": "Materials",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "custom": {
+    "title": "Custom Line",
+    "body": "",
+    "links": [
+     [
+      "en/custom-schulter/",
+      "Custom Shoulder"
+     ],
+     [
+      "en/bone-segment/",
+      "Bone Segment"
+     ],
+     [
+      "en/special-heads/",
+      "Special Heads"
+     ],
+     [
+      "en/uni-inlay/",
+      "Uni Inlay"
+     ],
+     [
+      "en/antibakterielle-beschichtung/",
+      "Antibacterial Coating"
+     ],
+     [
+      "en/antibakterielle-spacer/",
+      "Antibacterial Spacer"
+     ],
+     [
+      "en/double-plate/",
+      "Double Plate"
+     ],
+     [
+      "en/tibia-connector/",
+      "Tibia Connector"
+     ],
+     [
+      "en/interpro-fracture-fixation/",
+      "Interpro Fracture Fixation"
+     ],
+     [
+      "en/connector/",
+      "Connector"
+     ],
+     [
+      "en/total-femur-con/",
+      "Total Femur Con"
+     ],
+     [
+      "en/3d-models/",
+      "3D Models"
+     ],
+     [
+      "en/tars/",
+      "Tars"
+     ]
+    ],
+    "art": ""
+   },
+   "trauma": {
+    "title": "Trauma",
+    "body": "",
+    "links": [
+     [
+      "en/trauma-intercus/",
+      "Trauma Intercus"
+     ],
+     [
+      "en/trauma-plates-medin/",
+      "Trauma Plates Medin"
+     ]
+    ],
+    "art": ""
+   },
+   "archiv": {
+    "title": "History archive",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "4fit": {
+    "title": "4 fit – knee system",
+    "body": "The 4Fit Primary Allergy Knee is part of the 4Fit Total Knee System.",
+    "links": [
+     [
+      "@4fit-tin",
+      "4Fit Primary Allergy Knee"
+     ],
+     [
+      "en/products/knee/4-fit-knee-system/",
+      "4 fit – knee system"
+     ]
+    ],
+    "art": "gold"
+   },
+   "4fit-tin": {
+    "title": "4Fit Primary Allergy Knee",
+    "body": "The 4Fit Primary Allergy Knee has a titanium nitride (TiN) coating. K-implant lists Standard, PS, Fix and Mobile variants.",
+    "links": [
+     [
+      "en/products/knee/4-fit-knee-system/4fit-primary-allergy-knee/",
+      "4Fit Primary Allergy Knee"
+     ]
+    ],
+    "art": "gold"
+   },
+   "modular": {
+    "title": "Modular-Knee",
+    "body": "Modular-Knee is one of the K-implant knee systems. Please contact the manufacturer for technical documentation.",
+    "links": [
+     [
+      "en/modular-knie/",
+      "Modular-Knee"
+     ]
+    ],
+    "art": "gold"
+   },
+   "mi-ms": {
+    "title": "Mi-Ms Short Stem",
+    "body": "Mi-MS is listed in the short stem section of the hip range.",
+    "links": [
+     [
+      "en/mi-ms/",
+      "Mi-Ms Short Stem"
+     ]
+    ],
+    "art": "gold"
+   }
+  },
+  "groups": {
+   "huefte": "en/products/hip/",
+   "knie": "en/products/knee/",
+   "schulter": "en/products/special-products/schulterversorgung/",
+   "gelenke": "en/products/extremitaeten-schulterversorgung/",
+   "revision": "en/products/revisionsversorgung/",
+   "tars": "en/tumor-tars/",
+   "osteosynthese": "en/products/osteosynthesis/",
+   "spezial": "en/products/special-products/",
+   "werkstoffe": "en/products/materials/",
+   "custom": "en/custom-line/",
+   "trauma": "en/trauma/",
+   "archiv": "en/products/knee/primary-supplies/deutsch-historienarchive/"
+  },
+  "detail": {
+   "4fit": "knie",
+   "4fit-tin": "knie",
+   "modular": "knie",
+   "mi-ms": "huefte"
+  },
+  "legal": [
+   "en/imprint/",
+   "en/privacy-policy/"
+  ]
+ },
+ "ru": {
+  "pages": {
+   "home": {
+    "title": "Ортопедические имплантаты",
+    "body": "K-implant разрабатывает и поставляет имплантаты суставов. Ассортимент включает системы для тазобедренных и коленных суставов, а также индивидуальные изделия.",
+    "links": [],
+    "art": "team"
+   },
+   "produkte": {
+    "title": "Продукция",
+    "body": "Выберите раздел или найдите изделие по названию.",
+    "links": [],
+    "art": ""
+   },
+   "patienten": {
+    "title": "Для пациентов",
+    "body": "Если у вас есть вопросы об имплантате, вы можете договориться о встрече с представителем K-implant. Печатное руководство для пациентов можно получить в компании или у лечащего врача.",
+    "links": [
+     [
+      "ru/patienteninformationen_ru/",
+      "Для пациентов"
+     ],
+     [
+      "ru/patienteninformationen_ru/qualitycheck/",
+      "Проверка качества  / Регистрация эндопротеза"
+     ],
+     [
+      "ru/ru_contact/",
+      "Контакт"
+     ]
+    ],
+    "art": "team"
+   },
+   "unternehmen": {
+    "title": "О компании",
+    "body": "K-implant GmbH — компания в сфере медицинской техники из Гарбсена, недалеко от Ганновера. Основные направления работы — эндопротезирование суставов и разработка индивидуальных изделий.",
+    "links": [
+     [
+      "ru/company-ru/",
+      "О нашей фирме"
+     ],
+     [
+      "ru/company-ru/development_ru/",
+      "Разработки"
+     ],
+     [
+      "ru/company-ru/ru-history/",
+      "История фирмы"
+     ],
+     [
+      "ru/company-ru/quality_ru/",
+      "Качество"
+     ],
+     [
+      "ru/company-ru/quality_ru/deutsch-dienstleistung-2/",
+      "Услуга"
+     ]
+    ],
+    "art": "gold"
+   },
+   "kontakt": {
+    "title": "Контакты",
+    "body": "K-implant GmbH · Andreaestraße 52 · 30826 Garbsen",
+    "links": [
+     [
+      "ru/ru_contact/",
+      "Контакт"
+     ],
+     [
+      "ru/ru_contact/ru-anfahrt/",
+      "Как подъехать"
+     ],
+     [
+      "ru/ru_contact/ru-downloadbereich/",
+      "Загрузки"
+     ]
+    ],
+    "art": ""
+   },
+   "aktuelles": {
+    "title": "Новости",
+    "body": "Из архива мероприятий 2026 года",
+    "links": [
+     [
+      "ru/5491-2/5491/",
+      "13.–14.11.2026 · Minden · Hands-on Trauma & Ortho Simulation"
+     ],
+     [
+      "ru/deutsch-ekb-19-endoprothetikkongress-berlin-12-bis-14-februar-2026/5488/",
+      "12.–14.02.2026 · Berlin · EKB 19"
+     ],
+     [
+      "ru/category/news/",
+      "Новости"
+     ],
+     [
+      "ru/category/eventplaner/",
+      "Календарь событий"
+     ],
+     [
+      "ru/category/ru-press/",
+      "Пресса"
+     ]
+    ],
+    "art": ""
+   },
+   "huefte": {
+    "title": "Тазобедренные суставы",
+    "body": "",
+    "links": [
+     [
+      "ru/products_ru/huefte_ru/ru-hueftschaefte/",
+      "Ножки"
+     ],
+     [
+      "ru/kurzschaefte/",
+      "kurzschäfte"
+     ],
+     [
+      "@mi-ms",
+      "Mi-Ms"
+     ],
+     [
+      "ru/bx/",
+      "BX"
+     ],
+     [
+      "ru/stems/",
+      "standartschäfte"
+     ],
+     [
+      "ru/exp/",
+      "EXP"
+     ],
+     [
+      "ru/mueller/",
+      "Geradschaft"
+     ],
+     [
+      "ru/spo/",
+      "SPO-Schaft"
+     ],
+     [
+      "ru/zs/",
+      "ZS-Schaft"
+     ],
+     [
+      "ru/eu/",
+      "EU-Schaft"
+     ],
+     [
+      "ru/amd/",
+      "AMD-Schaft"
+     ],
+     [
+      "ru/coxa-fit/",
+      "Coxa-Fit-Schaft"
+     ],
+     [
+      "ru/rb/",
+      "RB"
+     ],
+     [
+      "ru/pro-ms/",
+      "Pro-MS"
+     ],
+     [
+      "ru/products_ru/huefte_ru/ru-hueftkoepfe/",
+      "Головки"
+     ],
+     [
+      "ru/femoral-heads/",
+      "Femoral Heads"
+     ],
+     [
+      "ru/frakturkopf/",
+      "Frakturkopf"
+     ],
+     [
+      "ru/bipolarkopf/",
+      "Bipolarkopf"
+     ],
+     [
+      "ru/products_ru/huefte_ru/ru-hueftpfannen/",
+      "Чашки бедра"
+     ],
+     [
+      "ru/macro-hueftschaft/",
+      "Macro Hüftpfanne"
+     ],
+     [
+      "ru/cemented/",
+      "Cemented Cups"
+     ],
+     [
+      "ru/pr/",
+      "PR"
+     ],
+     [
+      "ru/opti/",
+      "Opti"
+     ]
+    ],
+    "art": ""
+   },
+   "knie": {
+    "title": "Коленные суставы",
+    "body": "",
+    "links": [
+     [
+      "@modular",
+      "Modular-Knie"
+     ],
+     [
+      "ru/3d-knie/",
+      "3D-Knie"
+     ],
+     [
+      "ru/zn-knie/",
+      "ZN-Knee"
+     ]
+    ],
+    "art": "gold"
+   },
+   "schulter": {
+    "title": "Плечевые суставы",
+    "body": "",
+    "links": [
+     [
+      "ru/schultersystem-i/",
+      "Schultersystem I"
+     ],
+     [
+      "ru/schultersystem-ii/",
+      "Schultersystem II"
+     ]
+    ],
+    "art": ""
+   },
+   "gelenke": {
+    "title": "Малые суставы",
+    "body": "",
+    "links": [
+     [
+      "ru/hand/",
+      "Hand"
+     ],
+     [
+      "ru/upper-extremity/",
+      "Upper Extremity"
+     ],
+     [
+      "ru/tendon/",
+      "Tendon"
+     ],
+     [
+      "ru/fus/",
+      "Fuß"
+     ]
+    ],
+    "art": ""
+   },
+   "revision": {
+    "title": "Ревизионные системы",
+    "body": "",
+    "links": [
+     [
+      "ru/huftrevision/",
+      "hüftrevision"
+     ],
+     [
+      "ru/revisions-schaefte/",
+      "Revisions Schäfte"
+     ],
+     [
+      "ru/emr-schaft/",
+      "EMR Modularer Revisionsschaft"
+     ],
+     [
+      "ru/mc-revi-schaft/",
+      "MC Hüftrevisionsschaft"
+     ],
+     [
+      "ru/revisions-pfannen/",
+      "Revisions Pfannen"
+     ],
+     [
+      "ru/dual-mobilitytripolar/",
+      "Dual Mobility/Tripolar"
+     ],
+     [
+      "ru/oval-cup/",
+      "Ovale Revisionspfanne"
+     ],
+     [
+      "ru/knierevision/",
+      "Knierevision"
+     ],
+     [
+      "ru/4fit-revi-knie/",
+      "4Fit Revisionsknie"
+     ],
+     [
+      "ru/4fit-revi-hinge-knie/",
+      "4Fit Revisionsknie Hinged"
+     ],
+     [
+      "ru/accesories/",
+      "Zubehör"
+     ],
+     [
+      "ru/revision-tools/",
+      "Revisions-Tools"
+     ],
+     [
+      "ru/revision-meshes/",
+      "Revisionsnetze"
+     ],
+     [
+      "ru/revision-hip-spacer/",
+      "Hüft-Spacer"
+     ],
+     [
+      "ru/products_ru/ru-knie/ru-revisionsversorgung/",
+      "Ревиз. протезирование"
+     ]
+    ],
+    "art": ""
+   },
+   "tars": {
+    "title": "TARS",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "osteosynthese": {
+    "title": "Остеосинтез",
+    "body": "",
+    "links": [
+     [
+      "ru/products_ru/ru-osteo/ru-humanversorgung/ru-winkelstabile-systeme/",
+      "Угловая стабильность"
+     ],
+     [
+      "ru/products_ru/ru-osteo/ru-humanversorgung/ru-fuss-systeme/",
+      "Хирургия ступни"
+     ],
+     [
+      "ru/products_ru/ru-osteo/ru-humanversorgung/ru-durchbohrte-schrauben/",
+      "Канюлированные винты"
+     ],
+     [
+      "ru/products_ru/ru-osteo/ru-humanversorgung/ru-naegel/",
+      "Спицы"
+     ],
+     [
+      "ru/products_ru/ru-osteo/ru-humanversorgung/ru-draehte/",
+      "Спицы и проволока"
+     ],
+     [
+      "ru/products_ru/ru-osteo/ru-humanversorgung/ru-prox-femurnagelsystem/",
+      "Бедренный гвоздь"
+     ],
+     [
+      "ru/peripro-tauma/",
+      "Peripro-Tauma"
+     ],
+     [
+      "ru/rib-plate-trauma/",
+      "Rib Plate-Trauma"
+     ],
+     [
+      "ru/products_ru/ru-osteo/ru-veterinaerversorgung/",
+      "Ветеринария"
+     ]
+    ],
+    "art": ""
+   },
+   "spezial": {
+    "title": "Специальные изделия",
+    "body": "",
+    "links": [
+     [
+      "ru/navirobo/",
+      "Navigation & Roboter"
+     ],
+     [
+      "ru/bone-sub/",
+      "Knochenersatzmaterial"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-vessel-x/",
+      "Материал Vessel-X®"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-vessel-x/ru-osteo-g/",
+      "Материал Osteo-G – заменитель костной ткани"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-einwegmaschinen/",
+      "Одноразовые инструменты"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-accudrill/",
+      "Дрель аккумуляторная Аккудрель – Пауэртул"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-endodriver/",
+      "Эндодрайвер®"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-ausbauinstr/",
+      "Экстрактор протеза"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru_knochenzement/",
+      "Костный цемент"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-synimix-v/",
+      "Синимикс V"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-fev/",
+      "Для снятия хрящей"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-wundspreizer/",
+      "Ранорасширитель"
+     ],
+     [
+      "ru/products_ru/ru-sonderprodukte/ru-sonderanfertigungen/",
+      "Специсполнение"
+     ]
+    ],
+    "art": ""
+   },
+   "werkstoffe": {
+    "title": "Материалы",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "custom": {
+    "title": "Custom Line",
+    "body": "",
+    "links": [
+     [
+      "ru/custom-schulter/",
+      "Custom Schulter"
+     ],
+     [
+      "ru/bone-segment/",
+      "Bone Segment"
+     ],
+     [
+      "ru/special-heads/",
+      "Special Heads"
+     ],
+     [
+      "ru/uni-inlay/",
+      "Uni Inlay"
+     ],
+     [
+      "ru/antibakterielle-beschichtung/",
+      "Antibakterielle Beschichtung"
+     ],
+     [
+      "ru/antibakterielle-spacer/",
+      "Antibakterielle Spacer"
+     ],
+     [
+      "ru/double-plate/",
+      "Double Plate"
+     ],
+     [
+      "ru/tibia-connector/",
+      "Tibia Connector"
+     ],
+     [
+      "ru/interpro-fracture-fixation/",
+      "Interpro Fracture Fixation"
+     ],
+     [
+      "ru/connector/",
+      "Connector"
+     ],
+     [
+      "ru/total-femur-con/",
+      "Total Femur Con"
+     ],
+     [
+      "ru/3d-models/",
+      "3D Models"
+     ],
+     [
+      "ru/tars/",
+      "Tars"
+     ]
+    ],
+    "art": ""
+   },
+   "trauma": {
+    "title": "Травматология",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "archiv": {
+    "title": "Архив",
+    "body": "",
+    "links": [],
+    "art": ""
+   },
+   "modular": {
+    "title": "Modular-Knie",
+    "body": "Modular-Knee входит в линейку коленных систем K-implant. Техническую документацию можно запросить у производителя.",
+    "links": [
+     [
+      "ru/modular-knie/",
+      "Modular-Knie"
+     ]
+    ],
+    "art": "gold"
+   },
+   "mi-ms": {
+    "title": "Mi-Ms",
+    "body": "Mi-MS относится к категории коротких ножек тазобедренного сустава.",
+    "links": [
+     [
+      "ru/mi-ms/",
+      "Mi-Ms"
+     ]
+    ],
+    "art": "gold"
+   }
+  },
+  "groups": {
+   "huefte": "ru/products_ru/huefte_ru/",
+   "knie": "ru/products_ru/ru-knie/",
+   "schulter": "ru/products_ru/ru-sonderprodukte/schulterversorgung/",
+   "gelenke": "ru/products_ru/extremitaeten-schulterversorgung/",
+   "revision": "ru/products_ru/revisionsversorgung/",
+   "tars": "ru/tumor-tars/",
+   "osteosynthese": "ru/products_ru/ru-osteo/",
+   "spezial": "ru/products_ru/ru-sonderprodukte/",
+   "werkstoffe": "ru/products_ru/ru-werkstoffe/",
+   "custom": "ru/custom-line/",
+   "trauma": "ru/trauma/",
+   "archiv": "ru/products_ru/ru-knie/ru-primaerversorgung/deutsch-historienarchive/"
+  },
+  "detail": {
+   "modular": "knie",
+   "mi-ms": "huefte"
+  },
+  "legal": [
+   "ru/ru-impressum/",
+   "ru/ru-datenschutz/"
+  ]
+ }
+}
